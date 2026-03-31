@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>J WALKER BRICKWORK | Precision Masonry</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Manrope:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-bright": "#f9f9f9",
+                        "inverse-surface": "#2f3131",
+                        "on-error": "#ffffff",
+                        "on-background": "#1a1c1c",
+                        "secondary-fixed": "#e4e2e1",
+                        "inverse-on-surface": "#f1f1f1",
+                        "surface-container-low": "#f3f3f3",
+                        "primary-fixed": "#ffdad6",
+                        "secondary-fixed-dim": "#c8c6c6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#656464",
+                        "tertiary": "#353535",
+                        "outline": "#8e706d",
+                        "outline-variant": "#e2bebb",
+                        "on-primary-fixed": "#410003",
+                        "on-surface-variant": "#5a413e",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "primary-fixed-dim": "#ffb3ad",
+                        "primary-container": "#991118",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "surface": "#f9f9f9",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#bdbdbd",
+                        "on-surface": "#1a1c1c",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#4c4c4c",
+                        "surface-tint": "#b32728",
+                        "on-primary-container": "#ffa59e",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#e4e2e1",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary-fixed-variant": "#474747",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "surface-container": "#eeeeee",
+                        "background": "#f9f9f9",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "secondary": "#5f5e5e",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "surface-container-highest": "#e2e2e2",
+                        "inverse-primary": "#ffb3ad",
+                        "primary": "#72000a",
+                        "surface-variant": "#e2e2e2",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#910813"
+                    },
+                    fontFamily: {
+                        "headline": ["Epilogue", "sans-serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "0px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .perspective-text {
+            perspective: 1000px;
+        }
+        .monolith-shadow {
+            box-shadow: 0 20px 40px -20px rgba(26, 28, 28, 0.04);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        ::selection {
+            background-color: #991118;
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-white">
+<!-- 1. TOP NAVIGATION -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl flex justify-between items-center px-8 py-6 w-full max-w-full mx-auto">
+<div class="text-xl font-black tracking-tighter text-zinc-900 dark:text-white font-headline">
+            J WALKER BRICKWORK
+        </div>
+<div class="hidden md:flex gap-12 items-center">
+<a class="font-['Epilogue'] font-bold tracking-tight uppercase text-zinc-600 hover:text-red-700 transition-colors duration-300" href="#legacy">Legacy</a>
+<a class="font-['Epilogue'] font-bold tracking-tight uppercase text-zinc-600 hover:text-red-700 transition-colors duration-300" href="#services">Services</a>
+<a class="font-['Epilogue'] font-bold tracking-tight uppercase text-zinc-600 hover:text-red-700 transition-colors duration-300" href="#workforce">Workforce</a>
+<a class="font-['Epilogue'] font-bold tracking-tight uppercase text-zinc-600 hover:text-red-700 transition-colors duration-300" href="#portfolio">Portfolio</a>
+<a class="font-['Epilogue'] font-bold tracking-tight uppercase text-zinc-600 hover:text-red-700 transition-colors duration-300" href="#contact">Contact</a>
+</div>
+<button class="bg-primary-container text-white px-8 py-3 font-headline font-bold uppercase tracking-widest text-xs hover:bg-primary transition-all active:scale-95 duration-200">
+            GET A QUOTE
+        </button>
+</nav>
+<!-- 1. HERO SECTION -->
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden bg-on-surface">
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover opacity-60 grayscale hover:grayscale-0 transition-all duration-1000" data-alt="Cinematic wide shot of a master bricklayer precisely placing a red brick on a luxury architectural project at sunset with warm ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRZyvb1PvCS6QucMNBZrhCjCwwZI5EDW7FC6-gy5FfPk5MvYAEpEoTih_C1t6mP5ziDoXIOXHmFWYSaULZqHPYHXHX1BpVMDjlf13m2RIb5SojGo9qJMGsR2eL0UnMoHG3zBsKPccUg6DFeIehp1-Gtmfi-TVy0CvCj9w1s0nRdjyHPaQTYxC6EGHsiLgvgR5swyJbpfgtFEvqI1MaPeVwfpLZphIEHVR2MRGJYLSQEa8smfgSRm6JJAX5TG8Vktk6ZAer4Bk--ro"/>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-on-surface/80"></div>
+</div>
+<div class="relative z-10 text-center px-6 max-w-6xl">
+<h1 class="font-headline text-6xl md:text-9xl font-black text-white leading-none tracking-tighter mb-8 perspective-text">
+                CRAFTING <br/> EXCELLENCE <br/> <span class="text-primary-container">SINCE 1994</span>
+</h1>
+<p class="font-body text-surface-container-low text-xl md:text-2xl max-w-2xl mx-auto mb-12 tracking-wide font-light">
+                Architectural masonry defined by precision, structural integrity, and a multi-generational legacy.
+            </p>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<a class="bg-primary-container text-white px-12 py-5 font-headline font-bold uppercase tracking-[0.2em] hover:bg-primary transition-all flex items-center justify-center gap-4 group" href="#portfolio">
+                    VIEW PORTFOLIO
+                    <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 opacity-50">
+<span class="font-label text-xs text-white tracking-[0.5em] uppercase">Scroll</span>
+<div class="w-[1px] h-20 bg-gradient-to-b from-primary-container to-transparent"></div>
+</div>
+</section>
+<!-- 2. LEGACY STORY -->
+<section class="py-32 px-8 bg-surface" id="legacy">
+<div class="max-w-7xl mx-auto">
+<div class="grid md:grid-cols-2 gap-24 items-center">
+<div class="relative">
+<img alt="" class="w-full aspect-[4/5] object-cover grayscale" data-alt="Black and white portrait of founder Jonathan Walker on a construction site, looking determined, with architectural scaffolds in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrjX-1zXBaBgysLXlhfjwgw_HV5Bq5iNhjjAoK8kCc_f8pCA9fROzvfOYBz32Mtf0a8xZh-ZZwxw68Xn94i6j7bBFrw2WAbrUazMhcnCVhuXz2CX-w8d02-D_PO40eR8CCiTZa3FQT14FQ9hPAZHAn3BRwZGovaGxAVTOq7L96uYSFZaZu3Vnh7YwTL6hiLfwmFTjYZnUNCgd4HbGb_W7rpT4dNM6ncoR02WO4o5VZ_L-DfjyY3pvYpwF50tPVFhE9pHSNouVC2wg"/>
+<div class="absolute -bottom-8 -right-8 w-64 h-64 bg-primary-container p-10 flex flex-col justify-end text-white">
+<span class="font-headline text-5xl font-black">30+</span>
+<span class="font-label uppercase tracking-widest text-sm">Years of Craft</span>
+</div>
+</div>
+<div>
+<span class="font-label text-primary-container tracking-[0.4em] uppercase font-bold text-sm block mb-6">Our Genesis</span>
+<h2 class="font-headline text-5xl font-black text-on-surface mb-10 leading-tight">THE WALKER <br/>LEGACY</h2>
+<div class="space-y-8 text-on-surface-variant text-lg leading-relaxed font-light">
+<p>Established in 1994 by Jonathan Walker, our foundation was built on the singular principle of "Zero Compromise." What began as a specialist bricklaying crew has evolved into a nationally recognized masonry firm.</p>
+<p>In 2002, the firm transitioned into a Limited Company, marking a new era of commercial scale while maintaining the artisanal focus of our roots. Today, we are the first choice for developers who demand structural perfection.</p>
+</div>
+<!-- Interactive Timeline -->
+<div class="mt-16 grid grid-cols-3 border-t border-outline-variant/30 pt-10">
+<div class="group cursor-pointer">
+<span class="font-headline text-2xl font-bold text-primary-container mb-2 block">1994</span>
+<span class="font-label text-xs uppercase tracking-wider text-on-surface-variant group-hover:text-on-surface transition-colors">Foundation</span>
+</div>
+<div class="group cursor-pointer">
+<span class="font-headline text-2xl font-bold text-primary-container mb-2 block">2002</span>
+<span class="font-label text-xs uppercase tracking-wider text-on-surface-variant group-hover:text-on-surface transition-colors">Limited Co.</span>
+</div>
+<div class="group cursor-pointer">
+<span class="font-headline text-2xl font-bold text-primary-container mb-2 block">PRESENT</span>
+<span class="font-label text-xs uppercase tracking-wider text-on-surface-variant group-hover:text-on-surface transition-colors">Market Leaders</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. WHO WE ARE (LEADERSHIP) -->
+<section class="py-32 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="mb-20 text-center">
+<span class="font-label text-primary-container tracking-[0.4em] uppercase font-bold text-sm block mb-4">Leadership</span>
+<h2 class="font-headline text-5xl font-black text-on-surface">DIRECTORATE</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-12">
+<!-- Director 1 -->
+<div class="bg-surface-container-lowest p-12 group hover:bg-on-surface transition-colors duration-500 monolith-shadow">
+<img alt="" class="w-24 h-24 mb-10 object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Professional headshot of a construction director in a sharp suit with a focused expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEUGZxMVyPqZ8v0zyK4fka-JITAfWirM-jbJvCt7S6Gw1kg7CFVl5hU_nIW2sI7-zdTz0SP3ZVg5mgkP5LhMPi25EI9otrpwNOI3rLh-edUCxYo6k8dC9NrZ-UGOMNiWcIG3YabfoNld68xHo-jTqKSfcXgEoHTwxM5k5nOcavR-zLCr1NFgLx_dDFVDM95C2HHfxzbysxhp08tgGtwEAJTLiN6WzcRBaE5sCXNVDkvTJMIkeyY9Z9HZcBx86LSYXlrC8pDbeJvVo"/>
+<h3 class="font-headline text-2xl font-bold mb-2 group-hover:text-white">Jonathan Walker</h3>
+<p class="font-label text-primary-container tracking-widest text-xs uppercase mb-8">Managing Director</p>
+<p class="text-on-surface-variant group-hover:text-surface-variant/80 text-sm leading-relaxed">The visionary force behind our operational standards and client partnerships.</p>
+</div>
+<!-- Director 2 -->
+<div class="bg-surface-container-lowest p-12 group hover:bg-on-surface transition-colors duration-500 monolith-shadow">
+<img alt="" class="w-24 h-24 mb-10 object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Professional headshot of a technical director, modern and confident" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrh18GuVfa_hp81KJKaICFIhudli-RbWWqwseR6iq_tvtBqDXUFgHQOyO3IoKCWy-PSQSREbeuQLuDn0svUzaiKCkCYtuU8Ma0WSDp7KPpjpOfKZBuYep3S3hnWu4bGVrQ5kfGzxVJYWsUb5Q6-U6iUDxwsi_5StMaFKwSNUX0reUliDDgznO_De4xheIJ-PiHJ1x79wgs7CRHbUxTVz3rPsebdOXeYEbnLaewbaaEvjKkF1QHJdqXs9T0RRB2Ro7kmxa9AMFHhRw"/>
+<h3 class="font-headline text-2xl font-bold mb-2 group-hover:text-white">Marcus Reed</h3>
+<p class="font-label text-primary-container tracking-widest text-xs uppercase mb-8">Operations Director</p>
+<p class="text-on-surface-variant group-hover:text-surface-variant/80 text-sm leading-relaxed">Overseeing technical execution and project delivery across all UK sites.</p>
+</div>
+<!-- Director 3 -->
+<div class="bg-surface-container-lowest p-12 group hover:bg-on-surface transition-colors duration-500 monolith-shadow">
+<img alt="" class="w-24 h-24 mb-10 object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Professional headshot of a female commercial director with a modern architectural background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCAff7ak6DKfgguEJB8Mqa_AvSUkcRnNt3K-2IllcQlja3Q4w-Voo-RCeUgixHrWOt1zgdI7hBkLV8OogyKAMUna-Bpe5D-fBJRf5-466Wlj1dB48pTjL7KM02aEMyLo8ocmg3U7iuKP_nwTiB3EDH_vzqxH-CKBbhGU49ALkwFZFu2lRCH4-YTvg9ir6BL71CJzITifVTZ_CYCYqPkr9NiSAUu8fGiVSvZvbQSm2jorI9KBEsS48th37zl1MWsJh2HUvIH7HCuec"/>
+<h3 class="font-headline text-2xl font-bold mb-2 group-hover:text-white">Sarah Jenkins</h3>
+<p class="font-label text-primary-container tracking-widest text-xs uppercase mb-8">Commercial Director</p>
+<p class="text-on-surface-variant group-hover:text-surface-variant/80 text-sm leading-relaxed">Pioneering our sustainable growth and high-level contract management.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. SERVICES (Asymmetric Layout) -->
+<section class="py-32 px-8 overflow-hidden" id="services">
+<div class="max-w-7xl mx-auto">
+<div class="grid md:grid-cols-2 gap-0">
+<!-- Residential -->
+<div class="relative group h-[600px] overflow-hidden">
+<img alt="" class="absolute inset-0 w-full h-full object-cover grayscale transition-all duration-700 group-hover:scale-105 group-hover:grayscale-0" data-alt="Detailed view of luxury brickwork on a contemporary high-end residential mansion" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAULV_PqihDFACq5_ZlBS6jsihl0VZSl7bO3Rwle04q4FyRgYDXuScl1p2V5VzUIuqMdPBx3bMmgdOf4ecGygX_r3UUCuqh7lKA-C7h3bllarg-UGfysw5WO6EFtGkgcRjhulnt72B1ECX1p6HCkkqx1pRNtmugXdtpknbLccteQjhlpCl1h0X71dXneCnK_739jFPHt5eLsAsCS-Q3Cx8c_OcKg1nxdFGX0X9ldeHZAQMJ8Dijy58Q9u6tpMXU30Z-mHCcvFV_XM"/>
+<div class="absolute inset-0 bg-on-surface/60 flex flex-col justify-end p-16">
+<span class="font-label text-white/60 tracking-widest text-sm uppercase mb-4">Sectors</span>
+<h3 class="font-headline text-5xl font-black text-white mb-8">RESIDENTIAL</h3>
+<p class="text-white/80 max-w-md mb-8">Bespoke masonry for luxury housing developments and individual architectural homes.</p>
+<button class="w-fit text-primary-container border-b-2 border-primary-container font-headline font-bold uppercase py-2 tracking-widest hover:text-white hover:border-white transition-all">EXPLORE CASE STUDIES</button>
+</div>
+</div>
+<!-- Commercial -->
+<div class="bg-primary-container p-16 flex flex-col justify-center text-white">
+<h3 class="font-headline text-5xl font-black mb-8">COMMERCIAL</h3>
+<p class="text-white/80 max-w-md mb-12 text-lg leading-relaxed font-light">Large-scale structural masonry for logistics hubs, retail centers, and public infrastructure. Our capacity for high-volume, high-speed delivery remains unmatched.</p>
+<ul class="space-y-6">
+<li class="flex items-center gap-4 group">
+<span class="w-12 h-[1px] bg-white group-hover:w-20 transition-all"></span>
+<span class="font-label tracking-widest uppercase">Structural Framing</span>
+</li>
+<li class="flex items-center gap-4 group">
+<span class="w-12 h-[1px] bg-white group-hover:w-20 transition-all"></span>
+<span class="font-label tracking-widest uppercase">Architectural Facades</span>
+</li>
+<li class="flex items-center gap-4 group">
+<span class="w-12 h-[1px] bg-white group-hover:w-20 transition-all"></span>
+<span class="font-label tracking-widest uppercase">Retaining Structures</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. WORKFORCE & STATS -->
+<section class="py-32 px-8 bg-on-surface text-white" id="workforce">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-12">
+<div class="max-w-2xl">
+<span class="font-label text-primary-container tracking-[0.4em] uppercase font-bold text-sm block mb-6">Our People</span>
+<h2 class="font-headline text-6xl font-black leading-tight">SKILLED WORKFORCE. <br/>SUPERIOR DELIVERY.</h2>
+</div>
+<div class="grid grid-cols-2 gap-12 border-l border-white/10 pl-12">
+<div>
+<div class="font-headline text-5xl font-black text-primary-container mb-2">150+</div>
+<p class="font-label uppercase tracking-widest text-xs text-surface-variant">Skilled Operatives</p>
+</div>
+<div>
+<div class="font-headline text-5xl font-black text-primary-container mb-2">100%</div>
+<p class="font-label uppercase tracking-widest text-xs text-surface-variant">CSCS Compliant</p>
+</div>
+</div>
+</div>
+<div class="grid md:grid-cols-4 gap-4">
+<div class="bg-tertiary-container p-10 flex flex-col justify-between aspect-square hover:bg-primary-container transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl">engineering</span>
+<h4 class="font-headline text-xl font-bold uppercase tracking-tighter">Abrasive Wheel Training</h4>
+</div>
+<div class="bg-tertiary-container p-10 flex flex-col justify-between aspect-square hover:bg-primary-container transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl">verified</span>
+<h4 class="font-headline text-xl font-bold uppercase tracking-tighter">NVQ Level 2/3 Standard</h4>
+</div>
+<div class="bg-tertiary-container p-10 flex flex-col justify-between aspect-square hover:bg-primary-container transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl">safety_check</span>
+<h4 class="font-headline text-xl font-bold uppercase tracking-tighter">Site-Wide Compliance</h4>
+</div>
+<div class="bg-tertiary-container p-10 flex flex-col justify-between aspect-square hover:bg-primary-container transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl">group_work</span>
+<h4 class="font-headline text-xl font-bold uppercase tracking-tighter">Project-Specific Inductions</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. SUPERVISION CHECKLIST -->
+<section class="py-32 px-8 bg-surface-container-high relative overflow-hidden">
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-24 items-center">
+<div>
+<span class="font-label text-primary-container tracking-[0.4em] uppercase font-bold text-sm block mb-6">Execution</span>
+<h2 class="font-headline text-5xl font-black text-on-surface mb-12">THE GOLD STANDARD <br/>OF SUPERVISION</h2>
+<div class="space-y-4">
+<div class="bg-white p-6 flex items-center justify-between monolith-shadow group">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-primary-container">done_all</span>
+<span class="font-headline font-bold uppercase tracking-tight">SMSTS Certified Management</span>
+</div>
+<span class="w-2 h-2 bg-primary-container rounded-full group-hover:scale-150 transition-transform"></span>
+</div>
+<div class="bg-white p-6 flex items-center justify-between monolith-shadow group">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-primary-container">event_available</span>
+<span class="font-headline font-bold uppercase tracking-tight">Quarterly Staff Assessments</span>
+</div>
+<span class="w-2 h-2 bg-primary-container rounded-full group-hover:scale-150 transition-transform"></span>
+</div>
+<div class="bg-white p-6 flex items-center justify-between monolith-shadow group">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-primary-container">medical_services</span>
+<span class="font-headline font-bold uppercase tracking-tight">Advanced First Aid Training</span>
+</div>
+<span class="w-2 h-2 bg-primary-container rounded-full group-hover:scale-150 transition-transform"></span>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="absolute inset-0 border-[20px] border-primary-container/10 -m-8"></div>
+<img alt="" class="relative z-10 w-full grayscale" data-alt="Close-up of a construction manager pointing at technical blueprints with a site worker, symbolizing expert oversight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsYz10cWFNW5I577OzHhX-9woOVrApZkVcKxD82lVMHI4K0vU0nU3J4gu_z4LbnuFiqPizVYpmq7XaXjXEftkF_jac72e1FG8U6lYUSROYlM8NnOJ-A5FeTpcZcaroRpfLQHr7wBI1zTPxMGE9cE7s4c93WGRZDnDXAjTxuoEjo-uLGFw9ifqBHHg1l_LLc5miBkcrshK0A16StOiU4j4UoG81Vcbt17GxjiSi-TTTVV2SpYd0e_gP-S7h4_izwHkGB8zmg2xbVV4"/>
+</div>
+</div>
+</section>
+<!-- 7. TRAINING & STANDARDS (Infographic Style) -->
+<section class="py-32 px-8 bg-white">
+<div class="max-w-7xl mx-auto text-center">
+<span class="font-label text-primary-container tracking-[0.4em] uppercase font-bold text-sm block mb-6">Accreditations</span>
+<h2 class="font-headline text-5xl font-black text-on-surface mb-24">PRECISION FRAMEWORK</h2>
+<div class="grid md:grid-cols-3 gap-16 relative">
+<!-- Connectors -->
+<div class="hidden md:block absolute top-1/2 left-1/4 right-1/4 h-[2px] bg-surface-container-high -translate-y-1/2 -z-0"></div>
+<div class="relative z-10 bg-white px-8">
+<div class="w-24 h-24 bg-surface-container-low mx-auto flex items-center justify-center mb-8 border-2 border-primary-container/20">
+<span class="material-symbols-outlined text-4xl text-primary-container">architecture</span>
+</div>
+<h5 class="font-headline font-bold text-xl mb-4">NHBC STANDARDS</h5>
+<p class="text-on-surface-variant text-sm font-light">Strict adherence to the National House Building Council's rigorous structural guidelines.</p>
+</div>
+<div class="relative z-10 bg-white px-8">
+<div class="w-24 h-24 bg-surface-container-low mx-auto flex items-center justify-center mb-8 border-2 border-primary-container/20">
+<span class="material-symbols-outlined text-4xl text-primary-container">forum</span>
+</div>
+<h5 class="font-headline font-bold text-xl mb-4">TOOLBOX TALKS</h5>
+<p class="text-on-surface-variant text-sm font-light">Mandatory daily briefings ensuring all operatives are aligned on safety and quality.</p>
+</div>
+<div class="relative z-10 bg-white px-8">
+<div class="w-24 h-24 bg-surface-container-low mx-auto flex items-center justify-center mb-8 border-2 border-primary-container/20">
+<span class="material-symbols-outlined text-4xl text-primary-container">contract_edit</span>
+</div>
+<h5 class="font-headline font-bold text-xl mb-4">FLOW DIAGRAMS</h5>
+<p class="text-on-surface-variant text-sm font-light">Proprietary operational flows that minimize error and maximize structural integrity.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. HEALTH & SAFETY -->
+<section class="py-32 px-8 bg-on-surface">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-24 items-center">
+<div class="flex-1">
+<div class="inline-flex items-center gap-4 bg-primary-container/20 px-6 py-2 border border-primary-container mb-8">
+<span class="w-2 h-2 bg-primary-container rounded-full animate-pulse"></span>
+<span class="font-label text-primary-container tracking-widest text-xs uppercase font-bold">Safety Level: Critical</span>
+</div>
+<h2 class="font-headline text-5xl font-black text-white mb-10 leading-tight">EXTERNAL AUDITING. <br/>INTERNAL VIGILANCE.</h2>
+<div class="space-y-6 text-surface-variant leading-relaxed text-lg font-light">
+<p>Health and Safety is not a checklist; it is our culture. We employ independent external auditors to conduct unannounced site inspections, ensuring our standards never slip below the industry's absolute peak.</p>
+<p>Every J Walker site features a dedicated Safety Officer, reporting directly to the Directorate.</p>
+</div>
+</div>
+<div class="flex-1 grid grid-cols-2 gap-4 w-full">
+<div class="bg-white/5 aspect-square flex flex-col items-center justify-center border border-white/10 hover:border-primary-container transition-all">
+<span class="font-headline text-4xl font-black text-white mb-2">0</span>
+<span class="font-label text-xs uppercase tracking-widest text-primary-container">LTI Rate</span>
+</div>
+<div class="bg-white/5 aspect-square flex flex-col items-center justify-center border border-white/10 hover:border-primary-container transition-all">
+<span class="font-headline text-4xl font-black text-white mb-2">100%</span>
+<span class="font-label text-xs uppercase tracking-widest text-primary-container">PPE Compliance</span>
+</div>
+<div class="bg-white/5 aspect-square flex flex-col items-center justify-center border border-white/10 hover:border-primary-container transition-all">
+<span class="font-headline text-4xl font-black text-white mb-2">24/7</span>
+<span class="font-label text-xs uppercase tracking-widest text-primary-container">Surveillance</span>
+</div>
+<div class="bg-white/5 aspect-square flex flex-col items-center justify-center border border-white/10 hover:border-primary-container transition-all">
+<span class="font-headline text-4xl font-black text-white mb-2">AA</span>
+<span class="font-label text-xs uppercase tracking-widest text-primary-container">Audit Rating</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. PROJECT PORTFOLIO -->
+<section class="py-32 px-8 bg-surface" id="portfolio">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-20">
+<div>
+<span class="font-label text-primary-container tracking-[0.4em] uppercase font-bold text-sm block mb-6">Showcase</span>
+<h2 class="font-headline text-5xl font-black text-on-surface">MASTERWORKS</h2>
+</div>
+<button class="hidden md:block font-headline font-bold uppercase tracking-widest text-sm border-b-2 border-on-surface py-2 hover:text-primary-container hover:border-primary-container transition-all">ALL PROJECTS</button>
+</div>
+<div class="grid md:grid-cols-12 gap-8">
+<!-- Large Image -->
+<div class="md:col-span-8 relative group overflow-hidden h-[600px]">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 scale-100 group-hover:scale-110" data-alt="Cinematic shot of a newly finished premium housing estate with vibrant red brickwork and modern black-framed windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqsbj2IXeOu_-cW5FokGaip2oYk2FwZfrO-N862nwrEp6sQBfEWSiGz5QcIiTTQwxVPP3JeU49yRvEUNkSujTHsR3zxE4ecikRpvi2smmYYiHkGUCpxtBpW69k3EkxiBFBX4gXLxJZwGJ0EhNGwZsLIbTgMtjCmTKQsE5Ver9ViRDzVMVE4o2uvc8FCnF6nDEsw5uOKRC5FL9hg8q7yhBRyZqi1ZZ1hK1KmwzMooBwZ4PDoou-Fy3OYi9BhLKEKYg3mJbciB2oJBg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-12 flex flex-col justify-end text-white">
+<span class="font-label uppercase tracking-widest text-xs mb-2">Residential Development</span>
+<h4 class="font-headline text-3xl font-bold">THE QUARTZ ESTATE</h4>
+</div>
+</div>
+<!-- Small Image 1 -->
+<div class="md:col-span-4 relative group overflow-hidden h-[600px]">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 scale-100 group-hover:scale-110" data-alt="Technical close-up of geometric brickwork patterns on a modern museum building" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhNlLJL83aDrEfoNg5o-KO3aoceA8E-iEN2Qe8PlXLssKCMm3SjpwjepPcefO1xH9t9ZuTOd3-QrE-vA5poO14yJAnRS5Zg8rI7WgycfRkJ6xnFY7XPU_TqJAWUuxBlR8-xzfMqZa72EVEtbIfwyubXuh38y1s6Szryhiha8c6fgPPJpfH11No1h9GDOktYLmVZN520ivSpSKjQhhixdkeqkZS5IhU8MMlyIdZ3Hs6_KB1gxe65pqsK9RbUZMPkH8ilvxrwmeRUcw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-12 flex flex-col justify-end text-white">
+<span class="font-label uppercase tracking-widest text-xs mb-2">Commercial Hub</span>
+<h4 class="font-headline text-3xl font-bold">NEXUS PARK</h4>
+</div>
+</div>
+<!-- Small Image 2 -->
+<div class="md:col-span-4 relative group overflow-hidden h-[400px]">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 scale-100 group-hover:scale-110" data-alt="Contemporary brick facade of a luxury apartment complex at night with architectural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIDXl6RHfdm7E8MGo0L0bYP1fmLxYE1yCjCG0WLsg10TCGwyhlQH-63ECiW1mxOPqUeCiG6-Yg3yJXLXE5ZGGcbAr3TPaRkvSv7-erzIwCHcNkTQpX4mWQXSOGbA79HC37EF_wCW_kAh_7bdSA7SK5UCcek21v4LK5TaY-df0oIlnJjyzcaOXSXuShteacr6NttRbpSNaTeXAqEFic9sKGcTU-HpsnY5nUbFNiotir2ZNjq636Wm3ngJDR6ehm3RHpnuagGgRMPW0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-12 flex flex-col justify-end text-white">
+<span class="font-label uppercase tracking-widest text-xs mb-2">Luxury Living</span>
+<h4 class="font-headline text-3xl font-bold">ELM TOWERS</h4>
+</div>
+</div>
+<!-- Mid Image -->
+<div class="md:col-span-8 relative group overflow-hidden h-[400px]">
+<img alt="" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 scale-100 group-hover:scale-110" data-alt="Aerial view of a sprawling industrial warehouse with high-quality structural brickwork nearing completion" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdoHd5B_o4Ucf8cbysmwewmdIrf2ElDO5xZbcqvix1xRB-88__C7vu8sNMqNPbw06Uk48c9bToKVehmU2F1tN3uoF-CekW15Jgt3THz-zs182s3PqfLilZdKehH-DSQQQW0LZUgZYekf0CfDC69nc1aQX7BsS7CcJAe3Y8gGKRJz1ZV4dzZC2dMusZe2-5aqYTTQPjRN6wdzkGJ2YpTCwWsTDisBgPgplIUG5sabWcfcUbp_vsq5Vr3jfFwEjCb5UWI39GzVcD_HM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 p-12 flex flex-col justify-end text-white">
+<span class="font-label uppercase tracking-widest text-xs mb-2">Logistics Center</span>
+<h4 class="font-headline text-3xl font-bold">GLOBAL REACH HUB</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. FINAL CTA/CONTACT -->
+<section class="py-32 px-8 bg-surface-container-lowest" id="contact">
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-32">
+<div>
+<h2 class="font-headline text-6xl font-black text-on-surface mb-12 leading-[1.1] tracking-tighter">BUILT ON TRUST. <br/>DRIVEN BY <br/><span class="text-primary-container">EXCELLENCE.</span></h2>
+<div class="space-y-12">
+<div>
+<span class="font-label text-on-surface-variant tracking-[0.4em] uppercase text-xs block mb-4">Our Headquarters</span>
+<p class="font-headline text-2xl font-bold">102 Precision Way, Masonry District, <br/>London, UK EC1A 2BN</p>
+</div>
+<div>
+<span class="font-label text-on-surface-variant tracking-[0.4em] uppercase text-xs block mb-4">Inquiries</span>
+<p class="font-headline text-2xl font-bold">020 7946 0123 <br/>enquiries@jwalkerbrickwork.com</p>
+</div>
+</div>
+</div>
+<div class="bg-surface p-16 monolith-shadow">
+<form class="space-y-10">
+<div class="relative group">
+<input class="w-full bg-transparent border-b-2 border-outline-variant focus:border-primary-container focus:ring-0 text-on-surface font-headline font-bold uppercase py-4 transition-all placeholder:text-on-surface-variant/40" placeholder="Full Name" type="text"/>
+</div>
+<div class="relative group">
+<input class="w-full bg-transparent border-b-2 border-outline-variant focus:border-primary-container focus:ring-0 text-on-surface font-headline font-bold uppercase py-4 transition-all placeholder:text-on-surface-variant/40" placeholder="Email Address" type="email"/>
+</div>
+<div class="relative group">
+<select class="w-full bg-transparent border-b-2 border-outline-variant focus:border-primary-container focus:ring-0 text-on-surface font-headline font-bold uppercase py-4 transition-all appearance-none cursor-pointer">
+<option>Commercial Project</option>
+<option>Residential Project</option>
+<option>Employment Inquiry</option>
+</select>
+</div>
+<div class="relative group">
+<textarea class="w-full bg-transparent border-b-2 border-outline-variant focus:border-primary-container focus:ring-0 text-on-surface font-headline font-bold uppercase py-4 transition-all placeholder:text-on-surface-variant/40 resize-none" placeholder="Brief Summary of Project" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary-container text-white py-6 font-headline font-bold uppercase tracking-[0.3em] hover:bg-primary transition-all active:scale-95 duration-200">
+                        INITIATE CONSULTATION
+                    </button>
+</form>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full bg-zinc-100 dark:bg-zinc-900">
+<div class="text-lg font-bold text-zinc-900 dark:text-white font-headline mb-8 md:mb-0">
+            J WALKER BRICKWORK LTD.
+        </div>
+<div class="flex flex-wrap justify-center gap-12 mb-8 md:mb-0">
+<a class="font-['Manrope'] text-sm tracking-widest uppercase text-zinc-500 hover:text-zinc-900 transition-all" href="#">Privacy Policy</a>
+<a class="font-['Manrope'] text-sm tracking-widest uppercase text-zinc-500 hover:text-zinc-900 transition-all" href="#">Terms of Service</a>
+<a class="font-['Manrope'] text-sm tracking-widest uppercase text-zinc-500 hover:text-zinc-900 transition-all" href="#">Health &amp; Safety Certification</a>
+</div>
+<div class="font-['Manrope'] text-xs tracking-widest uppercase text-zinc-400">
+            © 2024 J WALKER BRICKWORK LTD. BUILT ON PRECISION.
+        </div>
+</footer>
+</body></html>
